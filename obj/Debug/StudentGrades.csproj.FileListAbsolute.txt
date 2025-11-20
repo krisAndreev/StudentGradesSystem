@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\StudentGrades\bin\Debug\StudentGrades.exe.config
+C:\Users\User\source\repos\StudentGrades\bin\Debug\StudentGrades.exe
+C:\Users\User\source\repos\StudentGrades\bin\Debug\StudentGrades.pdb
+C:\Users\User\source\repos\StudentGrades\obj\Debug\StudentGrades.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\StudentGrades\obj\Debug\StudentGrades.Properties.Resources.resources
+C:\Users\User\source\repos\StudentGrades\obj\Debug\StudentGrades.csproj.GenerateResource.cache
+C:\Users\User\source\repos\StudentGrades\obj\Debug\StudentGrades.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\StudentGrades\obj\Debug\StudentGrades.exe
+C:\Users\User\source\repos\StudentGrades\obj\Debug\StudentGrades.pdb
+C:\Users\User\source\repos\StudentGrades\obj\Debug\StudentGrades.exe.config
+C:\Users\User\source\repos\StudentGrades\obj\Debug\StudentGrades.Forms.AddStudentForm.resources
+C:\Users\User\source\repos\StudentGrades\obj\Debug\StudentGrades.GradeCourseForm.resources
+C:\Users\User\source\repos\StudentGrades\obj\Debug\StudentGrades.Forms.AddCourseForm.resources
+C:\Users\User\source\repos\StudentGrades\obj\Debug\StudentGrades.Forms.SetupCourseForm.resources
